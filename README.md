@@ -144,7 +144,34 @@ The resting-state analysis incorporates:
 - Absolute and relative frequency-band power
 - Occipital region-of-interest analysis
 - Channel-specific scalp mapping
-- Configurable amplitude-based epoch screening
+- Configurable amplitude-based epoch screenin
+g
+## Cloud Dataset
+
+AlphaLab includes all 218 resting-state EEG
+recordings from 109 participants in EEGMMIDB.
+
+- 109 eyes-open recordings (R01)
+- 109 eyes-closed recordings (R02)
+- 64 EEG channels
+- 160 Hz sampling frequency
+
+The recordings are redistributed under the
+Open Data Commons Attribution License v1.0.
+
+Source: Schalk, G. (2009). EEG Motor Movement/Imagery
+Dataset (version 1.0.0). PhysioNet.
+
+https://doi.org/10.13026/C28G6P
+
+License:
+https://opendatacommons.org/licenses/by/1-0/
+
+Motor execution and imagery recordings are available
+from the original PhysioNet repository.
+
+The MIT software license does not apply to
+the EEG dataset.
 
 ### Frequency Bands
 
