@@ -1,0 +1,20 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Raw EEG data
+S[0-9][0-9][0-9]/
+*.edf
+*.edf.event
+RECORDS
+ANNOTATORS
+SHA256SUMS.txt
+wfdbcal
+
+# macOS
+.DS_Store
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
