@@ -33,3 +33,6 @@ results/validation_predictions.csv
 .env
 .streamlit/secrets.toml
 
+
+.agents/
+.claude/
