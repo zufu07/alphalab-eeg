@@ -1,0 +1,56 @@
+
+cff-version: 1.2.0
+message: "If you use AlphaLab in your research, please cite this software and the original EEG dataset."
+title: "AlphaLab: An Open-Source EEG Research and Machine Learning Platform"
+type: software
+authors:
+  - name: "Zufar"
+    affiliation: "Middlesex University, London"
+version: "0.9.5"
+license: MIT
+abstract: >
+  AlphaLab is an open-source computational neuroscience
+  platform for EEG signal processing, spectral analysis,
+  preprocessing sensitivity, scalp topography, statistical
+  inference and participant-independent machine learning.
+keywords:
+  - EEG
+  - Neuroscience
+  - Computational neuroscience
+  - Machine learning
+  - Signal processing
+  - Alpha oscillations
+  - Neurotechnology
+  - Open science
+references:
+  - type: data
+    title: "EEG Motor Movement/Imagery Dataset"
+    authors:
+      - family-names: Schalk
+        given-names: Gerwin
+    year: 2009
+    version: "1.0.0"
+    doi: "10.13026/C28G6P"
+    url: "https://doi.org/10.13026/C28G6P"
+  - type: article
+    title: "BCI2000: A General-Purpose Brain-Computer Interface (BCI) System"
+    authors:
+      - family-names: Schalk
+        given-names: Gerwin
+      - family-names: McFarland
+        given-names: Dennis J.
+      - family-names: Hinterberger
+        given-names: Thilo
+      - family-names: Birbaumer
+        given-names: Niels
+      - family-names: Wolpaw
+        given-names: Jonathan R.
+    journal: "IEEE Transactions on Biomedical Engineering"
+    year: 2004
+    volume: 51
+    issue: 6
+    start: 1034
+    end: 1043
+    url: "https://pubmed.ncbi.nlm.nih.gov/15188875/"
+
+

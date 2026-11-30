@@ -1,9 +1,11 @@
-# Python environment
+# Python
 .venv/
+venv/
 __pycache__/
 *.pyc
+.pytest_cache/
 
-# Raw EEG data
+# Raw EEG dataset
 S[0-9][0-9][0-9]/
 *.edf
 *.edf.event
@@ -11,10 +13,23 @@ RECORDS
 ANNOTATORS
 SHA256SUMS.txt
 wfdbcal
+64_channel_sharbrough*
+
+# Generated machine learning data
+models/
+*.joblib
+results/ml_features.csv
+results/ml_predictions.csv
+results/validation_predictions.csv
+
+# Backups
+*_backup.py
+*_backup.md
 
 # macOS
 .DS_Store
 
-# Streamlit secrets
+# Secrets
+.env
 .streamlit/secrets.toml
 
